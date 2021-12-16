@@ -4,6 +4,9 @@
 Short demo here: 
 
 ## Table of Contents
-
+* [Project Idea](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#project-idea)
 ## Project Idea
 The idea behind this project was to develop a generic mbed library for a three axis table, and to prototype a table using said library. 
+
+![Image of the assembled prototype](https://github.com/Magiwarriorx/mbed_threeAxis/blob/main/20211215_020530%20-%20Copy.jpg?raw=true)
+Image of the final prototype.
