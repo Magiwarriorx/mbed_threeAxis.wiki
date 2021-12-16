@@ -771,7 +771,7 @@ Below is a link to the threeAxis library itself:
 https://os.mbed.com/users/magiwarriorx/code/threeAxis/
 
 ## Future Direction
-* Currently the prototype is making a very loud noise when running. I believe this is an issue with not providing the steppers with enough current, but I am hesitant to provide the motors with more current as I cannot find specs for the CNC machine's stepper motors. Further increasing the current available to each stepper may require a larger power supply.
+* Currently the prototype is making a very loud noise when running. I believe this is an issue with not providing the steppers with enough current, but I am hesitant to provide the motors with more current as I cannot find specs for the CNC machine's stepper motors. Further increasing the current available to each stepper may require a larger power supply, and potentially thicker gauge wire.
 
 * Support for per-axis step ratios would be nice, as would a more accurate step-ratio value.
 
