@@ -52,7 +52,7 @@ Below is a block diagram. Please note the following:
 
 ## Source
 
-The below files are also uploaded to this repository 
+The below files are also uploaded to this repository.
 
 ### main.cpp
 
