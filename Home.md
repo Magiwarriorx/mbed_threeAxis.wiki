@@ -35,3 +35,11 @@ Block diagram of the prototype's electronics.
 
 *note that the 3018's motherboard includes 3 breadboard compatible A4988 stepper drivers, which can be used in place of the DRV8825 drivers
 
+## Schematic
+
+Below is a block diagram. Please note the following: 
+* If using a DRV8825 driver, "FAULT" can be left NC.
+* On the A4988 driver, "FAULT" is instead "VCC LOGIC" and must be connected to logic high. There is no VCC LOGIC on the DRV8825.
+* You must adjust the current limit for each stepper by adjusting the potentiometer on each driver board. Rotation direction, and exact calculation for the current limit, vary from manufacturer to manufacturer. For the linked DRV8825's specifically, the calculation seems to be VRef * 2 = Imax. Slightly rotating the potentiometers counterclockwise, from the 12 o'clock position to the 11 o'clock position, yields a VRef of 0.6~0.7, yielding an IMax of 1.2~1.4A.
+
+![Circuit Schematic](https://github.com/Magiwarriorx/mbed_threeAxis/blob/main/CircuitSchematic.png?raw=true)
