@@ -7,11 +7,11 @@
 Short demo here: 
 
 ## Table of Contents
-* [Project Idea](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#project-idea)
-* [Parts List](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#parts-list)
-* [Schematic](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#schematic)
-* [Source](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#source)
-* [Future Direction](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#future-direction)
+* [Project Idea](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/wiki#project-idea)
+* [Parts List](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/wiki#parts-list)
+* [Schematic](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/wiki#schematic)
+* [Source](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/wiki#source)
+* [Future Direction](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/wiki#future-direction)
 
 ## Project Idea
 The idea behind this project was to develop a mbed library to control a three axis table, and to prototype a table using said library. 
