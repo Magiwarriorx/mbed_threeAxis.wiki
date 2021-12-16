@@ -5,6 +5,8 @@ Short demo here:
 
 ## Table of Contents
 * [Project Idea](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#project-idea)
+* [Parts List](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#parts-list)
+
 ## Project Idea
 The idea behind this project was to develop a mbed library to control a three axis table, and to prototype a table using said library. 
 
@@ -19,4 +21,17 @@ Block diagram of the prototype's electronics.
 
 ## Parts List
 
+* Controller: [Mbed LPC1768](https://www.sparkfun.com/products/9564)
+* LCD: [uLCD-144G2](https://www.sparkfun.com/products/11377)
+* Buck converter: [mEZD71202A-G](https://www.mouser.com/ProductDetail/monolithic-power-systems-mps/mezd71202a-g/?qs=%252bdQmOuGyFcG69FWXDS3Mmg%3D%3D)
+* Bluetooth: [Adafruit Bluefruit LE UART Friend](https://www.adafruit.com/product/2479)
+* Stepper drivers*: [DRV8825 Stepper Motor Driver](https://www.zyltech.com/drv8825-stepper-motor-driver-module-3-4-or-5-pack/)
+* Barrel jack: [DC Barrel Jack Adapter - Breadboard Compatible](https://www.sparkfun.com/products/10811)
+* Power supply: [Tensility Corp. 16-00226 15v, 2.4A](https://www.digikey.com/en/products/detail/tensility-international-corp/16-00226/13235974)
+* Wires: 22 gauge solid and stranded wire
+* Capacitors: 47uF electrolytic capacitors
+* Resistors: 10k ohm resistors
+* CNC machine frame*: [Twotrees CNC 3018 Pro Router Kit](https://www.microcenter.com/product/640585/twotrees-cnc-3018-pro-router-kit) 
+
+*note that the 3018's motherboard includes 3 breadboard compatible A4988 stepper drivers, which can be used in place of the DRV8825 drivers
 
