@@ -10,6 +10,8 @@ Short demo here:
 * [Project Idea](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#project-idea)
 * [Parts List](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#parts-list)
 * [Schematic](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#schematic)
+* [Source](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#source)
+* [Future Direction](https://github.com/Magiwarriorx/mbed_threeAxis/wiki/Home/#future-direction)
 
 ## Project Idea
 The idea behind this project was to develop a mbed library to control a three axis table, and to prototype a table using said library. 
@@ -765,8 +767,23 @@ This build of the program is dependent on the mbed rtos library, revision 123:58
 https://os.mbed.com/users/magiwarriorx/code/threeAxisTable/
 
 Below is a link to the threeAxis library itself:
+
 https://os.mbed.com/users/magiwarriorx/code/threeAxis/
 
 ## Future Direction
-Currently the prototype is making a very loud noise when running. I believe this is an issue with not providing the steppers with enough current, but I am hesitant to provide the motors with more current as I cannot find specs for the CNC machine's stepper motors.
+* Currently the prototype is making a very loud noise when running. I believe this is an issue with not providing the steppers with enough current, but I am hesitant to provide the motors with more current as I cannot find specs for the CNC machine's stepper motors.
 
+* Support for per-axis step ratios would be nice, as would a more accurate step-ratio value.
+
+* Support for a generic tool object, to enable using the library to control real world CNC machines and 3D printers, would also be nice.
+
+* Support for per-command speed values, instead of a singular global speed value, would enable finger control over the table.
+
+* The code could stand to undergo several significant optimizations and improvements. 
+
+
+```
+Alan Simms
+Georgia Institue of Technology
+Last Updated: 12/16/21
+```
